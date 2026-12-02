@@ -942,7 +942,7 @@
     {
       "id": "getting-started/signup",
       "title": "Signing up at getrivet.ca/start",
-      "description": "What each of the eight signup questions is for, and what happens after you tap Start my free trial.",
+      "description": "What each of the nine signup questions is for, and what happens after you tap Start my free trial.",
       "url": "/getting-started/signup",
       "section": "Getting started"
     },
@@ -1070,6 +1070,13 @@
       "title": "Call forwarding to your Rivet number",
       "description": "Two patterns for routing your existing line to Rivet — toggle on with *72 when you step away, or replace your carrier's voicemail so missed calls automatically forward.",
       "url": "/practice-phone/call-forwarding",
+      "section": "Practice phone"
+    },
+    {
+      "id": "practice-phone/contact-types",
+      "title": "Contact types and Text them your number",
+      "description": "Mark each contact as a Client, a Colleague or Personal, and send them one text with your practice number",
+      "url": "/practice-phone/contact-types",
       "section": "Practice phone"
     },
     {

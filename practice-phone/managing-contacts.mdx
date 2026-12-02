@@ -5,7 +5,7 @@ description: "Add, edit, and tag the people who use your practice line — inclu
 
 The Contacts tab is the address book for your practice. Each entry is one person — name, phone number, and optional notes. Contacts show up everywhere a phone number does: voicemail rows, message threads, recents, the incoming-call screen.
 
-The address book is also where you handle the awkward edge case of *personal* contacts who happen to dial or text the practice line. You can mark a contact as Personal, and Rivet will skip the auto-reply for that number.
+The address book is also where you handle the awkward edge case of *personal* contacts who happen to dial or text the practice line. You can mark a contact as Personal or Colleague, and Rivet will skip the auto-reply for that number.
 
 ## Where it lives
 
@@ -14,7 +14,7 @@ Contacts is in the bottom navigation. The layout is iOS-Contacts-style:
 - A search icon and a `+` button at the top.
 - An alphabetical list of contacts below, grouped by first letter.
 - An A–Z scroll rail pinned to the right edge — drag down it to jump to a letter.
-- A "Personal" pill on rows where you've suppressed auto-replies.
+- A Colleague or Personal badge on those rows.
 
 Tap a row to open the contact's detail page.
 
@@ -25,7 +25,7 @@ Tap a row to open the contact's detail page.
     Choose "Create new" from the action sheet. (The other option, "Upload contacts from phone," is the bulk import — see [Importing contacts](/practice-phone/importing-contacts).)
   </Step>
   <Step title="Fill in the fields">
-    Name, phone, optional notes. The phone field formats as you type. Phone is required; name is optional but recommended.
+    Name, phone, optional notes, and a contact type (Client, Colleague or Personal). The phone field formats as you type. Phone is required; name is optional but recommended.
   </Step>
   <Step title="Save">
     The contact lands in the alphabetical list immediately, and the detail page opens for that contact.
@@ -50,19 +50,9 @@ The contact detail page has three round action tiles:
 - **Message** — opens the conversation thread with this contact, or starts a new one if you've never messaged them.
 - **Video** — sends them a text with your waiting-room URL, then drops you into the thread so you can see when they tap the link.
 
-## Marking a contact as Personal
+## Contact type
 
-A toggle below the notes section: **"Personal contact — Suppress auto-replies for this number."**
-
-When you flip it on, Rivet confirms ("Tag as Personal?") and then permanently skips the auto-reply pipeline for that number. If they leave a voicemail, the voicemail still transcribes and tags — it just doesn't send a text back to them.
-
-Use this for:
-
-- Family and friends who occasionally dial the practice line.
-- A colleague you don't want canned-replying to.
-- A recurring spam caller you can't block at the carrier level.
-
-The Personal pill shows on the row in the Contacts list so you can see at a glance which numbers are tagged. Toggle it off whenever — the auto-reply behavior resumes.
+Every contact is a Client, a Colleague or Personal. Change it under **Contact type** on the contact's page. Colleague and Personal contacts skip your auto-replies, and the Contacts list shows a badge for each. See [Contact types and Text them your number](/practice-phone/contact-types).
 
 ## Deleting a contact
 
@@ -88,6 +78,9 @@ This is the most common way contacts get added in practice — you respond to a 
 <CardGroup cols={2}>
   <Card title="Importing contacts" icon="upload" href="/practice-phone/importing-contacts">
     Bring in contacts from your phone in one batch.
+  </Card>
+  <Card title="Contact types and Text them your number" icon="user-group" href="/practice-phone/contact-types">
+    Client, Colleague or Personal, and the one text that shares your number.
   </Card>
   <Card title="How auto-reply works" icon="reply" href="/practice-phone/auto-response">
     What the Personal toggle suppresses.

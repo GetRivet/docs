@@ -110,7 +110,8 @@
             "group": "Contacts",
             "pages": [
               "practice-phone/managing-contacts",
-              "practice-phone/importing-contacts"
+              "practice-phone/importing-contacts",
+              "practice-phone/contact-types"
             ]
           }
         ]
