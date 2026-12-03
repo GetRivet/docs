@@ -35,6 +35,8 @@ This table is the specific answer most College reviewers and compliance officers
 | Voicemail audio (raw) | Telephony provider's storage | Twilio | United States (deleted at 30 days) |
 | SMS conversation content | Database | Supabase (`ca-central-1`) | Canada |
 | SMS records at telephony provider | Telephony provider's storage | Twilio | United States (deleted at 90 days) |
+| Pictures in text conversations | Object storage | Supabase (`ca-central-1`) | Canada (deleted with the text they came with) |
+| Picture copies at telephony provider | Telephony provider's storage | Twilio | United States (deleted once Rivet has stored or delivered the picture, and at 90 days at the latest) |
 | Call records (timestamps, durations) | Database | Supabase (`ca-central-1`) | Canada |
 | Call records at telephony provider | Telephony provider's storage | Twilio | United States (deleted at 90 days) |
 | Practice account, business record, settings | Database | Supabase (`ca-central-1`) | Canada |
